@@ -64,3 +64,20 @@ Save exact generation prompts and reference images for designs the user likes or
 - Do not place floating `Example` labels on artwork; disclose fictional/AI scenes in captions or source notes.
 - Saved font screenshots (`private-references/fonts/`) are visual references only, not verified font binaries/licences.
 - Whole-design favourites remain dormant for other posts unless explicitly requested.
+
+## 2026-12-14 artwork attribution and brand-color updates
+
+- No source names, citations, source URLs, attribution footers or research credits on any generated image, cover or carousel slide. Retain verified provenance in captions and research notes. Owner: "WE WILL NOT MENTION SOURCE IN ANY IMAGE". This overrides older on-slide source instructions.
+- Use the DealDock brand color subtly across content, including educational posts: small orange `#FF7A1A` accents, light peach tints and neutral mixes according to the design style. Avoid a saturated orange full background or a heavy orange cast; keep a recognizable brand connection without making color dominate. No fixed mandatory percentage. Owner: "WE WILL TRY TO USE BRAND COLOR BUT NOT FULLY ... A BIT LIGHT MIX ... AS PER DESIGN STYLE ... DONT OVER LOOK LIKE COLOR ... DONT ... LOOK OUT OF BRAND". This overrides the older product-only-orange restriction. The no-yellow rule and unbranded/faceless artwork rules remain.
+
+## 2026-12-14 carousel length
+
+- Default carousel content and artwork to **4–5 slides total**, including cover and close. Use four or five according to need. Generate more than five only when the owner explicitly requests more; record that request as `more_slides_requested: true`. Do not expand for topic complexity or copy a reference board's panel count. Honor an explicit shorter request. Owner: "DEFULT IT WIL MAKE 4-5 SLIDE AS NEEDED IF REQUESTED MORE SLIDE ONLY IT WILL GENERATE MORE SLIDE OR CONTENT". This overrides older 8–10-slide defaults and any assumption that the agent may freely increase length.
+
+## 2026-12-14 additional color clarification
+
+- Owner: "WE CAN USE DIFFERENT COLOR AS WELL". Other coordinated colors may lead when they fit the design style. DealDock orange is an optional subtle accent or tint, not mandatory on every image or slide. Retain an overall brand connection through voice, typographic craft and a consistent series system. Do not reduce all posts to the same peach/orange palette. Existing no-yellow and no-dominant-orange defaults remain unless specifically changed.
+
+## 2026-12-14 mandatory REG design library (latest)
+
+- All DealDock design styles must come from the saved REG catalogue, using the actual inspected reference image in generation. If no style is named, select an appropriate registered REG style by content. All cover alternatives and carousel interiors follow the same rule. No fresh/unregistered directions and no generic external template libraries. New owner-supplied references must be inspected and catalogued before use. This supersedes the older fresh-direction fallback and explicit-only reuse restriction. Other coordinated colors remain allowed, with restrained brand accents when useful. Source credits stay off artwork; carousel content/design defaults to 4–5 slides. Owner: "WE WILL ALWAYS USE NOW DESIGN STYLE FROM REG ONLY FOR DEAL DOCK UPDATE THAT IN THIS SHEET AS WELL".

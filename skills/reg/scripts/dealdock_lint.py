@@ -51,7 +51,18 @@ FORBIDDEN_PRICE_PATTERN = re.compile(
     re.IGNORECASE,
 )
 
-DISALLOWED_NON_PRODUCT_HEXES = {'#FF7A1A', '#F9D84A'}
+DISALLOWED_FULL_CANVAS_HEXES = {'#FF7A1A', '#F9D84A'}
+ON_ART_SOURCE_LABEL = re.compile(
+    r'^\s*(?:sources?|references?|citations?|credits?|courtesy|data source)\s*[:：]',
+    re.IGNORECASE | re.MULTILINE,
+)
+
+
+def lint_on_art_sources(headline: str, body: str) -> list[str]:
+    """Catch explicit attribution footers; inspect bare source names visually too."""
+    if ON_ART_SOURCE_LABEL.search(f'{headline}\n{body}'):
+        return ['Source names and citations belong in captions/research notes, never on artwork.']
+    return []
 
 
 def lint_dealdock_slide(
@@ -61,7 +72,7 @@ def lint_dealdock_slide(
     is_product_post: bool = False,
 ) -> list[str]:
     """Return a list of DealDock copy/claims/color violations for one slide."""
-    errors: list[str] = []
+    errors: list[str] = lint_on_art_sources(headline, body)
     combined = f'{headline}\n{body}'
 
     if re.search(r'\bdeal\s?dock\b', combined, re.IGNORECASE):
@@ -86,9 +97,9 @@ def lint_dealdock_slide(
     if price_match:
         errors.append(f'DealDock subscription price "{price_match.group(0)}" must never appear in content (see offer-and-claims.md).')
 
-    if not is_product_post and background.upper() in DISALLOWED_NON_PRODUCT_HEXES:
+    if background.upper() in DISALLOWED_FULL_CANVAS_HEXES:
         errors.append(
-            f'Background {background} uses DealDock orange/yellow, which is disallowed on non-product posts (set is_product_post: true only for product-feature posts).'
+            f'Background {background} is a disallowed full-canvas field. Use a style-led palette with restrained orange accents or tints when useful; other colors may lead. Never yellow.'
         )
 
     return errors

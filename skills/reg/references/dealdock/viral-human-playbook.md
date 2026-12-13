@@ -34,7 +34,7 @@ Rule: never tell the audience "the algorithm does X" unless it is grade A. Grade
 | 6 | Carousels and photos are judged for originality since Apr 2026. Mostly-unoriginal accounts lose recommendations. | A | S5 | Our own diagrams, our own words, our own drawn UI. No screenshots of other people's posts as the content. |
 | 7 | Engagement bait ("comment YES", "tag 3 friends") and clickbait get reduced distribution. | A | S23 | One honest CTA. "Comment PILOT" works only because there is a real thing behind it. |
 | 8 | Carousels got the highest median engagement per reach on Instagram in 2025 (6.90% vs Reels 3.31%), but Reels got about 36% more reach. | B | S8 | Carousels win depth (saves, sends, comments). Pair them with Reels for reach. |
-| 9 | Carousels using all 10 slides passed 2% engagement in an older 22M-post study; 2 to 3 slide carousels were the most common. | C (old data) | S9 | Long is fine when every slide earns its place. 8 to 10 is our default. Up to 20 is allowed. |
+| 9 | Carousels using all 10 slides passed 2% engagement in an older 22M-post study; 2 to 3 slide carousels were the most common. | C (old data) | S9 | Historical research does not determine our length. Owner default: 4–5 total slides; more than five only on explicit request. |
 | 10 | Search matches caption text, name, username, bio. Instagram says keywords belong in the caption. Captions also help its systems understand the post. | A / B | S7 | First caption line = plain keyword phrase people would search. |
 | 11 | Hashtags help Instagram label a post but do not meaningfully increase reach. Max 5 per post. | B | S6 | 3 to 5 specific hashtags. Never a pile. |
 | 12 | Mosseri, year-end 2025: authenticity is getting scarce; polished perfection reads as a red flag; raw and specific reads as real. | B | S19 | A real-looking detail (a messy inbox, a real clause name, a date) beats glossy stock. |
@@ -68,24 +68,23 @@ Rule: never tell the audience "the algorithm does X" unless it is grade A. Grade
 
 ## 2. The carousel spine (Instagram, 4:5, 1080 x 1350)
 
-Default 8 to 10 slides. One idea per slide. Every slide answers "why swipe again?"
+Default **4–5 slides total**, including cover and close (owner update, 14 Dec 2026). Generate more than five only on explicit owner request, including content-only drafts. An explicit shorter request is allowed. One idea per slide; combine the useful tool and close when appropriate.
 
 | Slide | Job | Rules | Words |
 |---|---|---|---|
 | **1. Cover** | Stop the scroll and promise one specific payoff | One hook line, readable at grid size (see `cover-scoring.md`). A concrete noun in it (a clause, a number, a date, a platform). No logo-first, no "Thread", no "A guide to". Score 5 to 6 covers before you build | 4 to 10 |
 | **2. Second cover** | Hook again for people re-served on slide 2 (finding 4), and pay the first instalment | Must make sense with no slide 1. Give the sharpest fact or the stakes here, not a table of contents. A good trick: the runner-up cover line from scoring, plus one line of proof | 10 to 25 |
-| **3. Stakes** | Why this matters to *this* reader, this month | Earned with a real detail ("Net-60 means you're paid in March for a January post. Example."), not "This is important". Source line if it's a fact | 15 to 30 |
-| **4 to 8. The meat** | One step, mistake, clause or check per slide | Same layout every body slide so the eye learns where to look. Number them ("3/6"). Each one ends with a small unanswered question or a "but" that the next slide answers. Show the thing: a drawn contract line, a DM, a calendar | 15 to 35 each |
-| **N-1. The tool** | The thing worth saving | A script to copy, a checklist, a template, a 3-line reply. Make it screenshot-able on its own | up to 45 |
-| **N. Close** | One CTA with a reason | Pick one: Save (for reference), Send to <named person> (for reach), Comment <WORD> (only for a real template or PILOT). Small logo. No summary of everything above | 6 to 15 |
+| **3. Main point** | Deliver the most useful step, distinction or check | One clear point with a content-relevant visual. Keep source attribution in the caption/research notes | 15 to 35 |
+| **4. Optional extra point** | Add one necessary supporting step | Use only for a five-slide carousel; omit when four slides are enough | 15 to 35 |
+| **4 or 5. Tool and close** | Give a useful checklist, message or decision aid and one CTA | Make the useful content readable on its own; combine the tool and close instead of adding a separate CTA-only slide. No logo or source attribution | up to 45 |
 
 Rules that apply to every slide:
 - **Text size (ours):** body text at least 40 px on a 1080 px canvas; cover hook at least 90 px. If you can't read it on your phone at arm's length, cut words, not font size.
 - **Text density:** cover max about 10 words; body max about 35 (C, S22, vendor heuristics). DealDock target: 20 to 30.
 - **Safe margins (ours):** keep text 80 px from every edge. The profile grid crops 4:5 posts to 3:4, so the cover hook must sit in the middle 1012 x 1350.
 - **Swipe cue:** a shape, line or sentence that runs off the right edge and continues on the next slide. Adobe Express suggests testing with and without arrows (C, S21). Never write "Swipe →" as the main hook.
-- **Proof on the slide:** source name and month in small type on the slide that uses the fact ("FTC, 2023 guides"). Dan (persona 8) swipes away from unsourced numbers.
-- **Brand colour:** orange #FF7A1A only if the post is about DealDock itself. Otherwise the style's own palette, never yellow (see `rejected-and-preferences.md`).
+- **Proof off the artwork:** verify the fact and retain source names, dates and URLs in the caption/research notes. Never print source attribution on an image (owner update, 14 Dec 2026).
+- **Brand colour:** use restrained DealDock orange #FF7A1A accents or pale peach/neutral mixes across content, adapted to the style. Avoid a dominant saturated orange field; never yellow (owner update, 14 Dec 2026).
 
 ### Open loops that keep the swipe going (pick 1 or 2 per carousel)
 | Loop | How | Example (DealDock topic) |
@@ -111,7 +110,7 @@ Never reuse pre-written hooks. Every cover hook must be generated fresh from app
 
 What we never put on a cover: "secret", "hack", "nobody talks about this", "you won't believe", "the algorithm hates", "game-changer", "ultimate guide", rage-bait, a question answered with "yes". Also never a cover that promises more than the slides deliver (that's what kills sends).
 
-**Hook quality test (ours):** read it aloud to a creator friend. If they say "which word?" or "what clause?", it's working. If they say "ok", it's too vague. If they say "is that true?", put the source on slide 2.
+**Hook quality test (ours):** read it aloud to a creator friend. If they say "which word?" or "what clause?", it's working. If they say "ok", it's too vague. If they say "is that true?", verify the claim and put the source in the caption/research notes, never on artwork.
 
 ---
 
@@ -193,7 +192,7 @@ Score each line **0 = no, 1 = partly, 2 = yes**. 20 lines, max 40.
 | 8 | **"They'll open this again when ___" is answered** in one specific moment | |
 | 9 | **Named send-target** exists: you can say who they'd forward it to | |
 | 10 | **One CTA**, with a reason, matched to the content (save / send / comment) | |
-| 11 | **Every fact has a source we opened**, shown on the slide or in the caption; dates checked | |
+| 11 | **Every fact has a source we opened**, retained in the caption/research notes; no source attribution on artwork; dates checked | |
 | 12 | **Market named** where rules differ (India vs US) | |
 | 13 | **Labels in place:** "Example" for invented numbers; "not advice" for legal/tax/money | |
 | 14 | **Passes `anti-ai-slop.md` self-check** with zero hard fails | |
