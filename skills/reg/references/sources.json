@@ -1,0 +1,67 @@
+{
+  "prepared": "2026-12-13",
+  "owner_scope": "Design only. Ignore topics, claims, headlines, numbers and CTAs in source screenshots.",
+  "screenshots": [
+    {
+      "id": "micro-doodle-photo",
+      "file": "private-references/designs/01_micro-doodles-board.png",
+      "inspection": "visually inspected from owner attachment",
+      "use": "reference treatment only"
+    },
+    {
+      "id": "editorial-cutout",
+      "file": "private-references/designs/02_editorial-cutout.png",
+      "inspection": "visually inspected from owner attachment",
+      "use": "reference treatment only"
+    },
+    {
+      "id": "newsprint-collage",
+      "file": "private-references/designs/03_newsprint-cutout.png",
+      "inspection": "visually inspected from owner attachment",
+      "use": "reference treatment only"
+    },
+    {
+      "id": "retro-editorial",
+      "file": "private-references/designs/04_retro-editorial.png",
+      "inspection": "visually inspected from owner attachment",
+      "use": "reference treatment only"
+    },
+    {
+      "id": "jumbo-type",
+      "file": "private-references/designs/05_jumbo-type.png",
+      "inspection": "visually inspected from owner attachment",
+      "use": "reference treatment only"
+    },
+    {
+      "id": "cinematic-composite",
+      "file": "private-references/designs/06_cinematic-composite.png",
+      "inspection": "visually inspected from owner attachment",
+      "use": "reference treatment only"
+    },
+    {
+      "id": "playful-display",
+      "file": "private-references/designs/07_playful-type.png",
+      "inspection": "visually inspected from owner attachment",
+      "use": "reference treatment only"
+    }
+  ],
+  "instagram_links": [
+    {
+      "url": "https://www.instagram.com/p/DeFTomlkZyP/",
+      "inspection": "not inspected; web access failed and exact-post searches returned no results",
+      "screenshots_matched_to_link": false
+    },
+    {
+      "url": "https://www.instagram.com/p/Db8y5rFAhT9/",
+      "inspection": "not inspected; web access failed and exact-post searches returned no results",
+      "screenshots_matched_to_link": false
+    },
+    {
+      "url": "https://www.instagram.com/p/DdDrRzzCMBo/",
+      "inspection": "not inspected; web access failed and exact-post searches returned no results",
+      "screenshots_matched_to_link": false
+    }
+  ],
+  "fonts": "private-references/fonts/; reference screenshots only, not font binaries or verified licences",
+  "originals_policy": "Saved locally, preserved unchanged; private-references excluded from Git by default."
+}

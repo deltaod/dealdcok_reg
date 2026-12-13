@@ -1,0 +1,4 @@
+interface:
+  display_name: "REG"
+  short_description: "Reverse-engineer any image style or create artwork in REG's own saved visual styles"
+  default_prompt: "Use $reg to reverse-engineer a reference image style or generate original artwork from REG's saved styles."

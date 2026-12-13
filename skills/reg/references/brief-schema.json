@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "REG artwork brief (saved style or reverse-engineered style)",
+  "type": "object",
+  "required": ["slides"],
+  "oneOf": [
+    { "required": ["style_id"] },
+    { "required": ["style_spec"] },
+    { "required": ["style_spec_path"] }
+  ],
+  "properties": {
+    "style_id": {
+      "enum": [
+        "micro-doodle-photo",
+        "editorial-cutout",
+        "newsprint-collage",
+        "retro-editorial",
+        "jumbo-type",
+        "cinematic-composite",
+        "playful-display"
+      ]
+    },
+    "style_spec": {
+      "$ref": "style-spec-schema.json"
+    },
+    "style_spec_path": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Path (absolute or relative to brief/repo) to a reverse-engineered style-spec JSON file."
+    },
+    "taste_mode": {
+      "type": "string",
+      "enum": ["reg-default", "clean-room-external"],
+      "default": "reg-default",
+      "description": "reg-default enforces DealDock/REG unbranded, faceless, and palette defaults; clean-room-external reproduces any supplied style cleanly without DealDock-specific palette blocks while still forbidding copied brands/text/watermarks."
+    },
+    "canvas": {
+      "type": "object",
+      "default": { "width": 1080, "height": 1350 },
+      "description": "Defaults to 4:5 (1080x1350). Non-4:5 dimensions require custom_size_requested: true.",
+      "required": ["width", "height"],
+      "properties": {
+        "width": { "type": "integer", "minimum": 1, "maximum": 8192 },
+        "height": { "type": "integer", "minimum": 1, "maximum": 8192 }
+      }
+    },
+    "custom_size_requested": {
+      "type": "boolean",
+      "default": false,
+      "description": "Must be true when the user explicitly requests a size/aspect ratio other than 4:5."
+    },
+    "series_notes": { "type": "string" },
+    "slides": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "required": ["headline", "background"],
+        "properties": {
+          "headline": { "type": "string", "minLength": 1 },
+          "body": { "type": "string" },
+          "background": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+          "image_description": {
+            "type": "string",
+            "description": "Content-specific subject, action, context and composition. Required for image-required styles; omit for type-only style."
+          },
+          "typography_notes": { "type": "string" },
+          "layout_notes": { "type": "string" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "note": "Owner references describe visual treatment only. Layout percentages are visual starting estimates, not measurements. Image subjects must come from the approved future content.",
+  "styles": [
+    {
+      "id": "micro-doodle-photo",
+      "name": "Micro-doodle photography",
+      "reference_file": "private-references/designs/01_micro-doodles-board.png",
+      "image_policy": "required",
+      "image_kinds": [
+        "original product/object photography",
+        "small contextual pen doodles"
+      ],
+      "composition": "One tangible hero object dominates roughly the middle/lower60%; heading occupies upper20–30%; small supporting text stays separate. Use ONE panel's treatment, never recreate the four-panel board.",
+      "prompt_dna": "Tactile realistic photo object with sparse energetic ink marks that interact with its silhouette; mostly quiet paper field; confident compact heading. Doodles communicate an action from the approved content.",
+      "do_not_copy": "Source coffee/croissant/biscuits/cake, advertisers, human doodle characters and red four-panel board are not defaults.",
+      "palette_examples": [
+        "#F4F4F0",
+        "#DCE8F0",
+        "#E5DAD2",
+        "#A31835"
+      ]
+    },
+    {
+      "id": "editorial-cutout",
+      "name": "Minimal editorial cutout",
+      "reference_file": "private-references/designs/02_editorial-cutout.png",
+      "image_policy": "required",
+      "image_kinds": [
+        "single photographic cutout of a relevant object",
+        "faceless creator equipment or permitted silhouette"
+      ],
+      "composition": "Left aligned headline in upper25–35%, one short support line, large isolated cutout diagonally anchored in lower/right half; ample unoccupied space; no rounded stock-photo card.",
+      "prompt_dna": "Very bold geometric sans headline, clean subordinate grey line, oversized photographic cutout, selective saturated accent on the subject or a flat shape; restrained high contrast.",
+      "do_not_copy": "The source seated person, red book, headline and browser next-arrow are not default subjects.",
+      "palette_examples": [
+        "#FEFEFE",
+        "#DCE8F0",
+        "#F0DEE7",
+        "#202020",
+        "#C51D35"
+      ]
+    },
+    {
+      "id": "newsprint-collage",
+      "name": "Newsprint cutout collage",
+      "reference_file": "private-references/designs/03_newsprint-cutout.png",
+      "image_policy": "required",
+      "image_kinds": [
+        "original monochrome halftone/woodcut-like object",
+        "photographic cutout with paper edge",
+        "low-contrast typographic texture"
+      ],
+      "composition": "Stacked strong heading upper30–35%; central cutout on a simple colored disk around middle/lower50%; tiny optional supporting line. Background collage is faint texture, never competing readable paragraphs.",
+      "prompt_dna": "Black/white editorial collage, oversized headline or approved numeral, one striking colored circle, roughly cut white paper rim, faint newspaper texture and a sharply defined monochrome content-related hero.",
+      "do_not_copy": "Do not import108, source headline, mask face, copied newspaper headlines or red circle as compulsory content.",
+      "palette_examples": [
+        "#F6F5F1",
+        "#1C1C1C",
+        "#C92232",
+        "#5374A6"
+      ]
+    },
+    {
+      "id": "retro-editorial",
+      "name": "Retro editorial pairing",
+      "reference_file": "private-references/designs/04_retro-editorial.png",
+      "image_policy": "conditional",
+      "image_kinds": [
+        "two monochrome object cutouts",
+        "one grainy archival-feeling still life",
+        "type-only when approved brief is typographic"
+      ],
+      "composition": "Oversized heavy sans at top paired tightly with a thin expressive italic serif; small secondary datum only if supplied; paired cutouts occupy bottom45–55%; pale geometric field may sit behind them.",
+      "prompt_dna": "High-contrast heavy grotesk and elegant narrow italic serif; off-white/grey print atmosphere; black-and-white cutout photography with subtle grain; magazine-like asymmetry and spare supporting copy.",
+      "do_not_copy": "Do not reproduce the women, faces/hands,2026, trends headline or implied conversation unless the future owner brief explicitly calls for them.",
+      "palette_examples": [
+        "#F1F0EA",
+        "#BFC6CC",
+        "#D8E4DD",
+        "#1D1D1D"
+      ]
+    },
+    {
+      "id": "jumbo-type",
+      "name": "Expressive jumbo typography",
+      "reference_file": "private-references/designs/05_jumbo-type.png",
+      "image_policy": "none",
+      "image_kinds": [
+        "typography only"
+      ],
+      "composition": "Rounded extra-bold display fills about75–90% of frame; short stacked lines with controlled tilts/overlaps and deliberate edge tension; no photo/card inserted to fill space.",
+      "prompt_dna": "Cream-on-deep-burgundy or another high-contrast permitted palette; enormous rounded display forms, playful dense word composition, selective rotation; minimal supporting copy.",
+      "do_not_copy": "No automatic follow CTA, part13, source credit, added stock image, forced numbers or unreadable letter collisions.",
+      "palette_examples": [
+        "#A20D34",
+        "#FFFBEA",
+        "#2448B5",
+        "#191919"
+      ]
+    },
+    {
+      "id": "cinematic-composite",
+      "name": "Cinematic object composite",
+      "reference_file": "private-references/designs/06_cinematic-composite.png",
+      "image_policy": "required",
+      "image_kinds": [
+        "original photographic object integrated in a relevant scene",
+        "art-directed surreal composite with a clear semantic connection"
+      ],
+      "composition": "Expressive tight typographic cluster in upper30%; one dramatic hero object fills center and lower field; environment grounds it at bottom; support stays small and sparse in open space.",
+      "prompt_dna": "Ambitious editorial photo-composite, convincing material detail, shared light/shadows/perspective, carefully controlled depth, graphic headline that interacts with the object without hiding key text.",
+      "do_not_copy": "No automatic helmet, ocean, boat, birds, source logo claim or meaningless surreal prop. Use content-relevant creator objects; avoid generic neon/floating3D effects.",
+      "palette_examples": [
+        "#F4F4F2",
+        "#143E56",
+        "#B71837",
+        "#1D2124"
+      ]
+    },
+    {
+      "id": "playful-display",
+      "name": "Playful display type",
+      "reference_file": "private-references/designs/07_playful-type.png",
+      "image_policy": "optional",
+      "image_kinds": [
+        "type-only poster",
+        "small context-specific object illustration integrated into a letter"
+      ],
+      "composition": "Two or three giant expressive words across central65–80%; dark quiet background; optional small support line; typography remains the hero even if a tiny illustration appears.",
+      "prompt_dna": "Very heavy rounded wide display with energetic baseline/tilt, tight sculptural letter spacing and flat contrasting color. A small playful intervention may carry the approved meaning; not an unrelated mascot.",
+      "do_not_copy": "Orange/eyes/cartoon face from the reference do not override current DealDock palette and faceless rules. Do not copy source wording/handle.",
+      "palette_examples": [
+        "#191919",
+        "#E8DFF4",
+        "#F2EBD8",
+        "#C32D4D",
+        "#92B9E0"
+      ]
+    }
+  ]
+}

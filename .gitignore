@@ -1,0 +1,11 @@
+.agents/
+pyrefly.toml
+private-references/
+projects/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
