@@ -2,8 +2,8 @@
 
 ## Product sources: read these first for ANY product content (founder rule, 27 Nov 2026)
 Before writing or checking anything about DealDock itself (features, product intro, demo, screens, "how it works"), open:
-1. **The PRD:** `D:\Documents\ChatGPT\DealDock APP\dealdock-app\DealDock_Product_PRD.md`. Its scope note (4 Nov 2026) says parts are out of date; the never-auto-send rule always applies.
-2. **Current direction and what is built:** `D:\Documents\ChatGPT\DealDock APP\dealdock-app\docs\workflow-and-functionality-review-2026-11-04.md`, plus the matching doc in `docs\` for the feature shown (for example `email-channel.md`, `voice-and-audio-audit.md`, `go-live-2026-11-07.md`) and `pending.md` for live status.
+1. Read the [product requirements](product/DealDock_Product_PRD.md) for scope.
+2. Check the [workflow review](product/workflow-and-functionality-review.md) and the [dated pilot claims](current-card.md) before describing a feature as live.
 3. This file. If the app docs and this file disagree, ask the founder; don't pick one.
 Built is not the same as live: only claim what pilot creators can use today, as the founder confirms it.
 

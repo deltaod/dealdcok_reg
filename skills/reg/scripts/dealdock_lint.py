@@ -85,28 +85,36 @@ def lint_dealdock_slide(
     if re.search(r'\bdeal\s?dock\b', combined, re.IGNORECASE):
         errors.append('Owner currently omits DealDock from on-art text.')
 
-    slop_match = BANNED_SLOP_PATTERN.search(combined)
-    if slop_match:
-        errors.append(f'Banned AI-slop phrase in slide copy: "{slop_match.group(0)}" (see anti-ai-slop.md).')
-
-    symbol_match = BANNED_SYMBOLS_PATTERN.search(combined)
-    if symbol_match:
-        errors.append(f'Banned formatting symbol "{symbol_match.group(0)}" in slide copy (no em-dash, arrow, or emoji bullets).')
-
-    if NEGATIVE_PARALLELISM_PATTERN.search(combined):
-        errors.append('Banned negative-parallelism pattern ("It is not X. It is Y." / "Not just X, but Y.") in slide copy.')
-
-    claim_match = FORBIDDEN_CLAIMS_PATTERN.search(combined)
-    if claim_match:
-        errors.append(f'Forbidden DealDock claim/term in slide copy: "{claim_match.group(0)}" (see offer-and-claims.md).')
-
-    price_match = FORBIDDEN_PRICE_PATTERN.search(combined)
-    if price_match:
-        errors.append(f'DealDock subscription price "{price_match.group(0)}" must never appear in content (see offer-and-claims.md).')
+    errors.extend(lint_dealdock_copy(combined))
 
     if background.upper() in DISALLOWED_FULL_CANVAS_HEXES:
         errors.append(
             f'Background {background} is a disallowed full-canvas field. Use a style-led palette with restrained orange accents or tints when useful; other colors may lead. Never yellow.'
         )
+
+    return errors
+
+
+def lint_dealdock_copy(combined: str) -> list[str]:
+    """Check wording shared by artwork and captions."""
+    errors = []
+    slop_match = BANNED_SLOP_PATTERN.search(combined)
+    if slop_match:
+        errors.append(f'Banned AI-slop phrase in copy: "{slop_match.group(0)}" (see anti-ai-slop.md).')
+
+    symbol_match = BANNED_SYMBOLS_PATTERN.search(combined)
+    if symbol_match:
+        errors.append(f'Banned formatting symbol "{symbol_match.group(0)}" in copy (no em-dash, arrow, or emoji bullets).')
+
+    if NEGATIVE_PARALLELISM_PATTERN.search(combined):
+        errors.append('Banned negative-parallelism pattern ("It is not X. It is Y." / "Not just X, but Y.") in copy.')
+
+    claim_match = FORBIDDEN_CLAIMS_PATTERN.search(combined)
+    if claim_match:
+        errors.append(f'Forbidden DealDock claim/term in copy: "{claim_match.group(0)}" (see offer-and-claims.md).')
+
+    price_match = FORBIDDEN_PRICE_PATTERN.search(combined)
+    if price_match:
+        errors.append(f'DealDock subscription price "{price_match.group(0)}" must never appear in content (see offer-and-claims.md).')
 
     return errors
