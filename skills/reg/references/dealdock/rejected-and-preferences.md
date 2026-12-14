@@ -81,3 +81,11 @@ Save exact generation prompts and reference images for designs the user likes or
 ## 2026-12-14 mandatory REG design library (latest)
 
 - All DealDock design styles must come from the saved REG catalogue, using the actual inspected reference image in generation. If no style is named, select an appropriate registered REG style by content. All cover alternatives and carousel interiors follow the same rule. No fresh/unregistered directions and no generic external template libraries. New owner-supplied references must be inspected and catalogued before use. This supersedes the older fresh-direction fallback and explicit-only reuse restriction. Other coordinated colors remain allowed, with restrained brand accents when useful. Source credits stay off artwork; carousel content/design defaults to 4–5 slides. Owner: "WE WILL ALWAYS USE NOW DESIGN STYLE FROM REG ONLY FOR DEAL DOCK UPDATE THAT IN THIS SHEET AS WELL".
+
+## 2026-12-14 restrained brand wit
+
+- Owner rejected the cover with "Define the relationship", "babe" and a heart sticker as too much: "NO NOT LIKE THIS MUCH AS PER DEALDOCK BRAND WILL SUIT". Keep the requested Zomato-like playfulness subtle and consistent with DealDock: calm, sharp, useful creator-business writing with a little dry wit. Avoid over-flirty/cringey execution, dating-heavy metaphors and cute romance decoration unless specifically requested again. This is a tone adjustment, not permission to use any outside design.
+
+## 2026-12-14 design-route choice and bundled originals (latest)
+
+- Before creating artwork, ask once with reply buttons and a free-text option: use saved REG, create an original design, or use an owner-provided reference. Honor a clear existing choice without repeating the question. Original design is now allowed only when explicitly selected for that creative, never as an automatic fallback; this updates the earlier absolute REG-only rule. Never infer that all saved images are absent from descriptions alone. The 22 originals now ship in `skills/reg/assets/design-references/`; inspect them before asking for any replacement. Check specific missing paths and offer the routes rather than demanding uploads by default. Content-only drafts need no image reference. Owner requested this choice UI and explicitly authorized uploading the existing references to this repo and pushing the update.
