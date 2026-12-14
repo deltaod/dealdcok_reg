@@ -39,4 +39,4 @@ Solo Rs 4,000 a month (or $49), early pilot. **Never shown in content** (decided
 - **Free only.** No paid tools, APIs, plans or ads for now. Voice-over must be commercially cleared: a founder records it (unnamed, off camera), or a paid voice plan is bought later. ElevenLabs on the Free tier is not cleared for commercial posting (see CLIENT.md).
 
 ## Disclosures
-AI info label on for an AI voice or AI visuals. Paid partnership label only when a post is sponsored. "Not legal or tax advice" on contract and tax topics.
+AI info label on for an AI voice or AI visuals. Paid partnership label only when a post is sponsored. Put "Not legal or tax advice" in the caption on contract and tax topics, never on an image or carousel slide.

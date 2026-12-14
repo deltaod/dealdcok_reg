@@ -53,15 +53,22 @@ FORBIDDEN_PRICE_PATTERN = re.compile(
 
 DISALLOWED_FULL_CANVAS_HEXES = {'#FF7A1A', '#F9D84A'}
 ON_ART_SOURCE_LABEL = re.compile(
-    r'^\s*(?:sources?|references?|citations?|credits?|courtesy|data source)\s*[:：]',
+    r'^\s*(?:sources?|references?|citations?|credits?|courtesy|data source|image credit|from)\s*[:：]',
     re.IGNORECASE | re.MULTILINE,
+)
+ON_ART_DISCLAIMER = re.compile(
+    r'\b(?:not (?:legal(?: or tax)?|tax|financial) advice|for (?:educational|informational) purposes only|'
+    r'disclaimer\s*[:：])',
+    re.IGNORECASE,
 )
 
 
 def lint_on_art_sources(headline: str, body: str) -> list[str]:
-    """Catch explicit attribution footers; inspect bare source names visually too."""
+    """Catch explicit credits and disclaimers in every design mode."""
     if ON_ART_SOURCE_LABEL.search(f'{headline}\n{body}'):
-        return ['Source names and citations belong in captions/research notes, never on artwork.']
+        return ['Source names, references and credits belong in captions/research notes, never on artwork.']
+    if ON_ART_DISCLAIMER.search(f'{headline}\n{body}'):
+        return ['Disclaimers belong in captions, never on artwork.']
     return []
 
 

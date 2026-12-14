@@ -68,6 +68,7 @@ Save exact generation prompts and reference images for designs the user likes or
 ## 2026-12-14 artwork attribution and brand-color updates
 
 - No source names, citations, source URLs, attribution footers or research credits on any generated image, cover or carousel slide. Retain verified provenance in captions and research notes. Owner: "WE WILL NOT MENTION SOURCE IN ANY IMAGE". This overrides older on-slide source instructions.
+- Owner clarified that every image and carousel slide also excludes "Not legal advice", "Not tax advice", other disclaimers, reference names, "from ..." credits, and similar provenance text. Put required disclaimers in captions and retain sources in captions or research notes.
 - Use the DealDock brand color subtly across content, including educational posts: small orange `#FF7A1A` accents, light peach tints and neutral mixes according to the design style. Avoid a saturated orange full background or a heavy orange cast; keep a recognizable brand connection without making color dominate. No fixed mandatory percentage. Owner: "WE WILL TRY TO USE BRAND COLOR BUT NOT FULLY ... A BIT LIGHT MIX ... AS PER DESIGN STYLE ... DONT OVER LOOK LIKE COLOR ... DONT ... LOOK OUT OF BRAND". This overrides the older product-only-orange restriction. The no-yellow rule and unbranded/faceless artwork rules remain.
 
 ## 2026-12-14 carousel length
