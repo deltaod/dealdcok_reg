@@ -1,0 +1,35 @@
+{
+  "format": "carousel",
+  "taste_mode": "reg-default",
+  "pillar": "money-brand-deals",
+  "market": "both",
+  "post_date": "2026-12-22",
+  "status": "content draft v1, awaiting owner approval and design route",
+  "caption": "Holiday campaigns go live this week. The payment line in the contract decides whether that money lands in January or late February.\n\nSearch the PDF for \"net\" before you post, then check what starts the clock. Save this for the next brief that lands in your inbox.\n\nDates are an example. Not legal advice.",
+  "slides": [
+    {
+      "role": "cover",
+      "headline": "Your holiday Reel goes live on 24 Dec. When do you get paid?",
+      "body": "",
+      "image_description": "A desk calendar torn open at 24 December with a single folded payment slip tucked behind the page"
+    },
+    {
+      "role": "content",
+      "headline": "Search the contract for one word: net.",
+      "body": "Net-30, net-45, net-60. That number is how many days the brand has to pay you.",
+      "image_description": "A printed contract page with the word net circled once in pencil"
+    },
+    {
+      "role": "content",
+      "headline": "Then find what starts the clock.",
+      "body": "Usually your invoice date. Sometimes post approval, or month end.\nInvoice on 24 Dec with net-60 means money around 22 Feb.",
+      "image_description": "An old kitchen timer set beside a small stack of blank invoices"
+    },
+    {
+      "role": "close",
+      "headline": "Send the invoice the day the Reel goes live.",
+      "body": "Every day you wait gets added to the end.\nSave this for your next brief.",
+      "image_description": "A single envelope leaving an outbox tray, everything else on the desk still"
+    }
+  ]
+}
