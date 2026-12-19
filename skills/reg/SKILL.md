@@ -17,7 +17,7 @@ Saved REG remains the recommended route: inspect and attach the actual registere
 
 ## DealDock-Only Context (Read Before Any Copy)
 
-Start with the [current DealDock card](references/dealdock/current-card.md). For feature or pilot claims, consult [offer and claims](references/dealdock/offer-and-claims.md). For factual creator advice, open the relevant research and keep its provenance with the caption. For a carousel, load [carousel guidance](references/carousel-design.md). Consult the full voice and preference files when the brief raises a tone question.
+Start with the [current DealDock card](references/dealdock/current-card.md). Content planning and tracking live in the owner's Google Sheet; read [content-sheet.md](references/dealdock/content-sheet.md) for its ID, tabs, columns and update rules. For feature or pilot claims, consult [offer and claims](references/dealdock/offer-and-claims.md). For factual creator advice, open the relevant research and keep its provenance with the caption. For a carousel, load [carousel guidance](references/carousel-design.md). Consult the full voice and preference files when the brief raises a tone question.
 
 When the owner requests content first, record the approved headline, body, slide purpose and caption together in a versioned brief. Generate from that version. Return substantive copy changes for approval. Compare the exported slides in order with the brief at phone size, including every word, clipping, subject relevance and the selected panel where applicable. Use the export checker and record the visual review before marking a set ready.
 
@@ -54,6 +54,7 @@ When the owner requests content first, record the approved headline, body, slide
 
 ## Supporting Resources
 
+- [DealDock Content sheet](references/dealdock/content-sheet.md): spreadsheet ID, tabs, Content Calendar and Research & SEO columns, status values.
 - [DealDock knowledge pack](references/dealdock/README.md): brand, claims truth, voice, audience, anti-AI-slop, carousel playbook, and Obsidian research (`obsidian/`) + app specs (`product/`).
 - [Reverse-engineering protocol](references/reverse-engineering-protocol.md), [Style spec schema](references/style-spec-schema.json), [Brief schema](references/brief-schema.json).
 - [Style catalogue](references/styles.json), [Style recipes](references/style-recipes.md), [Typography](references/typography.md), [Visual checks](references/visual-checks.md), [Sources](references/sources.json), [Architecture study](references/architecture-study.md).

@@ -15,7 +15,8 @@ DealDock is a **revenue recovery inbox for Instagram-first & email commerce crea
 2. **[product/workflow-and-functionality-review.md](product/workflow-and-functionality-review.md)** — Current engineering build status (supersedes older PRD scope limits in [product/DealDock_Product_PRD.md](product/DealDock_Product_PRD.md)).
 3. **[brand-voice.md](brand-voice.md)**, **[audience.md](audience.md)**, **[pillars.md](pillars.md)**, **[idea-rubric.md](idea-rubric.md)**, **[moments-calendar.md](moments-calendar.md)** — Audience ICPs, 8 India/US panel personas, content mix, and editorial calendar.
 4. **[anti-ai-slop.md](anti-ai-slop.md)** & **[viral-human-playbook.md](viral-human-playbook.md)** — Hard-banned AI tells, 24-point human-voice gate, and 4:5 (`1080x1350`) carousel structure.
-5. **Obsidian Research (`obsidian/` — pure research & verified stats only, no pre-written content):**
+5. **[content-sheet.md](content-sheet.md)** — The owner's DealDock Content Google Sheet: ID, tabs, Content Calendar and Research & SEO columns, status values and update rules.
+6. **Obsidian Research (`obsidian/` — pure research & verified stats only, no pre-written content):**
    - [obsidian/Instagram-Research-Digest.md](obsidian/Instagram-Research-Digest.md) — Platform ranking signals, originality enforcement, AI label rules, safe zones, production limits.
    - [obsidian/01-strategy-synthesis.md](obsidian/01-strategy-synthesis.md) — 14-track research synthesis, pain ranking, and platform rules.
    - [obsidian/05-voice-of-customer.md](obsidian/05-voice-of-customer.md) — Verified creator pains, exact vocabulary, and objections.
