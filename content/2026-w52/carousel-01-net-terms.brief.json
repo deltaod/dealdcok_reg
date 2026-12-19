@@ -4,32 +4,42 @@
   "pillar": "money-brand-deals",
   "market": "both",
   "post_date": "2026-12-22",
-  "status": "content draft v1, awaiting owner approval and design route",
+  "status": "content draft v1, design route: saved REG minimal-creator-editorial; awaiting copy approval",
   "caption": "Holiday campaigns go live this week. The payment line in the contract decides whether that money lands in January or late February.\n\nSearch the PDF for \"net\" before you post, then check what starts the clock. Save this for the next brief that lands in your inbox.\n\nDates are an example. Not legal advice.",
   "slides": [
     {
       "role": "cover",
       "headline": "Your holiday Reel goes live on 24 Dec. When do you get paid?",
       "body": "",
-      "image_description": "A desk calendar torn open at 24 December with a single folded payment slip tucked behind the page"
+      "image_description": "A small desk calendar flipped open to 24 December, isolated grayscale cutout, shows the posting date the question hangs on",
+      "background": "#F8F4E9",
+      "reference_panel": "first panel at left: oversized headline and small isolated object"
     },
     {
       "role": "content",
       "headline": "Search the contract for one word: net.",
       "body": "Net-30, net-45, net-60. That number is how many days the brand has to pay you.",
-      "image_description": "A printed contract page with the word net circled once in pencil"
+      "image_description": "A single printed contract page with the word net circled once in pencil, isolated grayscale cutout, shows the one word to search for",
+      "background": "#F8F4E9",
+      "reference_panel": "third and fourth panels: headline left, small cutout and short support text"
     },
     {
       "role": "content",
       "headline": "Then find what starts the clock.",
       "body": "Usually your invoice date. Sometimes post approval, or month end.\nInvoice on 24 Dec with net-60 means money around 22 Feb.",
-      "image_description": "An old kitchen timer set beside a small stack of blank invoices"
+      "image_description": "An old wind-up kitchen timer, isolated grayscale cutout, shows the payment clock that starts from a trigger date",
+      "background": "#F8F4E9",
+      "reference_panel": "third and fourth panels: headline left, small cutout and short support text"
     },
     {
       "role": "close",
       "headline": "Send the invoice the day the Reel goes live.",
       "body": "Every day you wait gets added to the end.\nSave this for your next brief.",
-      "image_description": "A single envelope leaving an outbox tray, everything else on the desk still"
+      "image_description": "A brass mail slot with one folded paper sheet pushed halfway through, isolated grayscale cutout, shows sending the invoice right away",
+      "background": "#F8F4E9",
+      "reference_panel": "fifth panel at right: compact headline and small contextual object"
     }
-  ]
+  ],
+  "style_id": "minimal-creator-editorial",
+  "series_notes": "Warm ivory #F8F4E9 field, left-aligned stacked heavy black sans headlines, small subordinate sans copy, one short orange #FF7A1A dash per slide, generous negative space, one small isolated grayscale photographic object with soft shadow per slide, each object different and tied to that slide point."
 }
