@@ -16,7 +16,7 @@ Read the `READ ME (for AI)` tab before planning. If it conflicts with this skill
 | READ ME (for AI) | 1005 | Brief for any AI: purpose, tab guide, live counts, content patterns, video steps, rules, posting windows, dated REG design rules |
 | Content Calendar | 1003 | One row per piece and version: slot, status, style, folder, notes |
 | Video Scripts & Results | 1004 | One row per video: script, hook, pattern, voice, caption, results after 48 h |
-| Image Styles | 0 | Rows 1 to 94 are legacy and review only. Rows 95 to 116 are the 22 saved REG styles |
+| Image Styles | 0 | Numbers 1 to 32 are legacy designs, review only. Numbers 33 to 54 are saved REG styles, each linked to its image on GitHub |
 | Video Styles | 1001 | Historical video styles. New looks still come from REG |
 | Style Sources | 1002 | REG is the required design source. Other libraries are historical |
 | Research & SEO | 1949953499 | Caption, sources, alt text, checks and measurement plan per piece |
@@ -38,6 +38,28 @@ Read the `READ ME (for AI)` tab before planning. If it conflicts with this skill
 
 Sources and disclaimers go here and in the caption, never on artwork. `Telegram review` is filled only by the local Telegram workflow. Cloud sessions leave it blank.
 
+## Image Styles numbering (renumbered 19 Dec 2026)
+
+The owner deleted the legacy designs they did not want, and the `#` column was renumbered 1 to 54 with no gaps. Older notes that cite a style number (for example "style 79" or "choices 84 / 60 / 57 / 48") use the old numbers and no longer match. Use the Style ID instead.
+
+The REG rows carry the GitHub link to the bundled image in columns K (File / link), L (Preview) and N (Reference availability). Style IDs and sheet numbers:
+
+| # | Style ID | # | Style ID |
+|---|---|---|---|
+| 33 | `micro-doodle-photo` | 44 | `clipped-paper-editorial` |
+| 34 | `editorial-cutout` | 45 | `retro-browser-display` |
+| 35 | `newsprint-collage` | 46 | `torn-notebook-stickers` |
+| 36 | `retro-editorial` | 47 | `riso-photo-doodle` |
+| 37 | `jumbo-type` | 48 | `monochrome-illustrated-cards` |
+| 38 | `cinematic-composite` | 49 | `purple-modular-editorial` |
+| 39 | `playful-display` | 50 | `cream-display-editorial` |
+| 40 | `red-cartoon-display` | 51 | `photographic-editorial-series` |
+| 41 | `graph-paper-cutout` | 52 | `red-white-explainer` |
+| 42 | `floating-labels` | 53 | `purple-illustrated-story` |
+| 43 | `graph-paper-editorial` | 54 | `multicolor-object-explainer` |
+
+Not in the sheet yet: `minimal-creator-editorial` (registered 14 Dec 2026, used for the week 52 carousel). It is in `styles.json` and bundled in the repo. Add it as number 55 when the owner approves.
+
 ## Working rules
 
 - Read the calendar before proposing ideas. Do not repeat a topic or a near repeat already listed.
@@ -49,4 +71,4 @@ Sources and disclaimers go here and in the caption, never on artwork. `Telegram 
 ## Known conflicts with this skill (19 Dec 2026)
 
 1. **Prices and offer.** The READ ME "Offer" row lists Solo, Studio and Roster prices and "30 days free · No card needed". This skill's newer rules forbid prices in public content and use `Comment PILOT` as the CTA. Follow `offer-and-claims.md` and `current-card.md`. Do not copy prices or the free-trial line into posts.
-2. **Reference location.** READ ME section 11 points to a local Windows folder for REG references. In this repository the registered references ship under `skills/reg/assets/design-references/`.
+2. **Reference location.** READ ME section 11 still names a local Windows folder for REG references. The Image Styles tab links the bundled images on GitHub (`deltaod/dealdcok_reg`, `main`). In this repository they ship under `skills/reg/assets/design-references/`. Prefer the repository copy.
