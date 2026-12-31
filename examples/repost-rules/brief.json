@@ -1,0 +1,40 @@
+{
+ "format": "carousel",
+ "taste_mode": "reg-default",
+ "style_id": "multicolor-object-explainer",
+ "is_product_post": false,
+ "caption": "Since April 30, Instagram's originality rules cover photos and carousels as well as Reels.\n\nIf your account mostly posts other people's work without real changes, Instagram may stop recommending it to people who don't follow you. Your existing followers can still see your posts.\n\nIt can be undone. Your account can be recommended again once a significant share of your recent posts, over a rolling 30 days, counts as original.\n\nJust want to share someone's post? Use Instagram's repost button or your Story. The original creator keeps the credit.\n\nThese rules are separate from copyright. You still need permission to use someone else's work.\n\nSource: Instagram's Original Content Guidelines.",
+ "series_notes": "Same upper-left text grid, same medium-weight modern sans, 90px safe margins, five small segmented progress marks above the headline with the current slide's segment highlighted, soft paper-cut objects in the lower half. Tiny #FF7A1A accent only. No yellow. No people, hands, logos, app UI, handles, arrows or extra text. Full-bleed field with square corners.",
+ "slides": [
+  {
+   "headline": "You credited the creator. Instagram can still count it as a repost.",
+   "body": "",
+   "background": "#B7D594",
+   "image_description": "A large tactile paper-cut rubber stamp standing on two identical overlapping blank photo prints, the second print a paler copy of the first. No lettering on the stamp or prints."
+  },
+  {
+   "headline": "These edits don’t make it yours.",
+   "body": "A border. A watermark. A speed change. Subtitles. A credit in the caption.",
+   "background": "#6638D0",
+   "image_description": "One oversized blank photo print dressed up with an ornate picture frame, a strip of tape and a small dial, the picture inside plainly unchanged. No lettering."
+  },
+  {
+   "headline": "These can.",
+   "body": "Your own narration. Text that adds a joke, context or an opinion. Graphics that give new information.",
+   "background": "#F5F1F7",
+   "image_description": "A large studio microphone beside a chunky marker pen and a small paper bar-chart shape, grouped as one cluster in the lower half. No lettering."
+  },
+  {
+   "headline": "Try this before you post.",
+   "body": "Take your part out. If the post is virtually the same, it needs more of you in it.",
+   "background": "#BCD8ED",
+   "image_description": "A large jigsaw puzzle forming a simple landscape, with one contrasting piece lifted out and resting beside the gap. No lettering."
+  },
+  {
+   "headline": "Check where you stand.",
+   "body": "Open Settings, then Account Status. If your reach is limited, you can remove the post or appeal.\nSave this for your next repost.",
+   "background": "#241E23",
+   "image_description": "A large round gauge dial with a needle, made of layered paper, beside a simple bookmark ribbon. No numbers, no lettering."
+  }
+ ]
+}
